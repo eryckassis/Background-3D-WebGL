@@ -40,7 +40,7 @@ export default class Stage {
     waveWidth: 3,
     waveJitter: 0.2,
     waveMaxHeight: 0.4,
-    colorBase: "#1e1e1e",
+    colorBase: "#ffffff",
     colorHigh: "#a855f7",
   };
 
